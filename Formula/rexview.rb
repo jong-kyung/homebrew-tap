@@ -2,28 +2,28 @@
 class Rexview < Formula
   desc "Terminal diff viewer for Rex with narrative LLM walkthroughs"
   homepage "https://github.com/jong-kyung/rexview"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jong-kyung/rexview/releases/download/v0.2.0/rexview-aarch64-apple-darwin.tar.gz"
-      sha256 "3be232e109fc2200e45d98a874cba1f832287c6b3b2da0f00631afc795b47e8a"
+      url "https://github.com/jong-kyung/rexview/releases/download/v0.3.0/rexview-aarch64-apple-darwin.tar.gz"
+      sha256 "a77bd0aa7180339fa50f304a68e87b0865889aa6488cf2e48c4205e16bb405cb"
     end
     on_intel do
-      url "https://github.com/jong-kyung/rexview/releases/download/v0.2.0/rexview-x86_64-apple-darwin.tar.gz"
-      sha256 "e99a2111872ba7422167d83ecad1ba1de58b2c7f14771591f90b817e097a93d3"
+      url "https://github.com/jong-kyung/rexview/releases/download/v0.3.0/rexview-x86_64-apple-darwin.tar.gz"
+      sha256 "5b26db6fd28b6462feee16ad80d249cf20ba897795804187329f03c352945b23"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jong-kyung/rexview/releases/download/v0.2.0/rexview-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "53856d0b856a5af6af811c81bd93019ec20527eb50c392563164e6a238f91275"
+      url "https://github.com/jong-kyung/rexview/releases/download/v0.3.0/rexview-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "916ef9147d77d54d010e7701350962736d74368a2e4b25cd34daf51e70f97e5c"
     end
     on_intel do
-      url "https://github.com/jong-kyung/rexview/releases/download/v0.2.0/rexview-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "fde639f61a5781069980738f045f1c8460631569f2c144c4b74c193e4cfa80a5"
+      url "https://github.com/jong-kyung/rexview/releases/download/v0.3.0/rexview-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5e9b44f718709bb55bc4212d11cac7dd573686eab55b11e7b35a7e9a1f133170"
     end
   end
 
